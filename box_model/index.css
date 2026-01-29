@@ -1,0 +1,15 @@
+.parent{
+    height: 300px;
+    width: 400px;
+    border: 2px solid;
+    margin: 50px;
+    
+}
+
+.child{
+    height: 300px;
+    width: 400px;
+    border: 2px solid;
+    padding: 5px;
+    
+}
